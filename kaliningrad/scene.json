@@ -10,6 +10,7 @@
  "geojson": {
   "kgd": "kaliningrad.geojson"
  },
+ "countriesOverride": "countries-local-10m.geojson",
  "borders": {
   "countries": true,
   "color": "rgba(255,255,255,0.6)",
@@ -305,13 +306,31 @@
      "type": "region",
      "set": "countries",
      "names": [
-      "Belarus",
+      "Belarus"
+     ],
+     "style": "solid",
+     "fill": "zonePurple",
+     "t0": 1.9,
+     "label": "BELARUS",
+     "labelAt": [
+      28,
+      53.3
+     ]
+    },
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
       "Lithuania"
      ],
      "style": "solid",
-     "fill": "hot",
-     "t0": 2.2,
-     "opacity": 0.8
+     "fill": "zoneYellow",
+     "t0": 2.3,
+     "label": "LITHUANIA",
+     "labelAt": [
+      24.2,
+      55.6
+     ]
     },
     {
      "type": "caption",
@@ -348,19 +367,24 @@
      "t1": 14.8
     },
     {
-     "type": "region",
-     "set": "kgd",
-     "names": [
-      "Kaliningrad"
-     ],
-     "style": "zone",
-     "fill": "zoneYellow",
-     "t0": 2.2,
-     "label": "NORTHERN EAST PRUSSIA · GERMANY",
-     "labelAt": [
-      21.2,
-      55.25
-     ]
+     "type": "label",
+     "x": 540,
+     "y": 600,
+     "text": "GERMANY · PROVINCE OF EAST PRUSSIA",
+     "size": 40,
+     "weight": 700,
+     "anchor": "middle",
+     "color": "#f2df78",
+     "t0": 2.2
+    },
+    {
+     "type": "dot",
+     "lon": 20.51,
+     "lat": 54.71,
+     "r": 14,
+     "color": "yellow",
+     "ping": true,
+     "t0": 2.2
     },
     {
      "type": "pin",
@@ -397,17 +421,6 @@
    },
    "elements": [
     {
-     "type": "region",
-     "set": "kgd",
-     "names": [
-      "Kaliningrad"
-     ],
-     "style": "zone",
-     "fill": "zoneYellow",
-     "t0": 0,
-     "sfx": false
-    },
-    {
      "type": "number",
      "x": 540,
      "y": 520,
@@ -424,11 +437,20 @@
      "style": "solid",
      "fill": "hot",
      "t0": 2.0,
-     "label": "SOVIET UNION · 1945",
+     "label": "SOVIET · RENAMED KALININGRAD 1946",
      "labelAt": [
       21.2,
-      55.25
+      55.45
      ]
+    },
+    {
+     "type": "pin",
+     "lon": 20.51,
+     "lat": 54.71,
+     "label": "KÖNIGSBERG",
+     "t0": 0,
+     "sfx": false,
+     "color": "yellow"
     },
     {
      "type": "caption",

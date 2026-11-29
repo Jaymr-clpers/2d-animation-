@@ -41,19 +41,21 @@ shots = [
               {"type":"pin","lon":MOSCOW[0],"lat":MOSCOW[1],"label":"MOSCOW","t0":0.8,"sfx":False},
               {"type":"path","points":[MOSCOW,[30.3,54.5],[27.6,53.9],[25.3,54.7],[22.0,54.7]],"color":"sand","width":14,
                "glow":True,"dashed":True,"arrow":True,"t0":1.0,"drawDur":1.5},
-              C(["Belarus","Lithuania"], style="solid", fill="hot", t0=2.2, opacity=0.8),
+              C("Belarus", style="solid", fill="zonePurple", t0=1.9, label="BELARUS", labelAt=[28,53.3]),
+              C("Lithuania", style="solid", fill="zoneYellow", t0=2.3, label="LITHUANIA", labelAt=[24.2,55.6]),
               cap("You'd have to cross *another country*.")]},
  # 4 Königsberg
  {"start":13.5, "end":17.6, "cam":cam((20.9,54.7,7),(20.6,54.7,4.5)),
   "elements":[{"type":"title","text":"HOW?","y":420,"size":110,"t0":0.1,"t1":14.8},
-              kgd(style="zone", fill="zoneYellow", t0=2.2, label="NORTHERN EAST PRUSSIA · GERMANY", labelAt=[21.2,55.25]),
+              {"type":"label","x":540,"y":600,"text":"GERMANY · PROVINCE OF EAST PRUSSIA","size":40,"weight":700,"anchor":"middle","color":"#f2df78","t0":2.2},
+              {"type":"dot","lon":KCITY[0],"lat":KCITY[1],"r":14,"color":"yellow","ping":True,"t0":2.2},
               {"type":"pin","lon":KCITY[0],"lat":KCITY[1],"label":"KÖNIGSBERG","t0":3.1},
               cap("It used to be the German city of *Königsberg*.")]},
  # 5 1945
  {"start":17.6, "end":20.5, "flash":True, "cam":cam((20.6,54.7,4.5),(20.8,54.7,6)),
-  "elements":[kgd(style="zone", fill="zoneYellow", t0=0, sfx=False),
-              {"type":"number","x":540,"y":520,"text":"1945","size":160,"t0":0.2},
-              kgd(style="solid", fill="hot", t0=2.0, label="SOVIET UNION · 1945", labelAt=[21.2,55.25]),
+  "elements":[{"type":"number","x":540,"y":520,"text":"1945","size":160,"t0":0.2},
+              kgd(style="solid", fill="hot", t0=2.0, label="SOVIET · RENAMED KALININGRAD 1946", labelAt=[21.2,55.45]),
+              {"type":"pin","lon":KCITY[0],"lat":KCITY[1],"label":"KÖNIGSBERG","t0":0,"sfx":False,"color":"yellow"},
               cap("After World War Two, the *Soviet Union* took it.")]},
  # 6 USSR
  {"start":20.5, "end":23.6, "cam":cam((22,55,8),(36,56,48)),
@@ -148,7 +150,7 @@ shots = [
               cap("Forty miles. And *both sides are watching*.", t0=1.7)]},
 ]
 scene = {"title":"The Land Russia Can't Drive To","width":1080,"height":1920,"fps":30,"projection":"mercator",
-         "basemap":{"style":"satellite"},"geojson":{"kgd":"kaliningrad.geojson"},"borders":{"countries":True,"color":"rgba(255,255,255,0.6)","width":1.8},
+         "basemap":{"style":"satellite"},"geojson":{"kgd":"kaliningrad.geojson"},"countriesOverride":"countries-local-10m.geojson","borders":{"countries":True,"color":"rgba(255,255,255,0.6)","width":1.8},
          "sfxVolume":0.45,"autoSfx":True,"shots":shots}
 json.dump(scene, open(__file__.replace("build_scene.py","scene.json"),"w"), indent=1, ensure_ascii=False)
 print("shots:", len(shots))
