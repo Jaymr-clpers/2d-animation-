@@ -1,0 +1,742 @@
+[
+ {
+  "w": "There's",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "w": "a",
+  "start": 0.34,
+  "end": 0.46
+ },
+ {
+  "w": "piece",
+  "start": 0.46,
+  "end": 0.64
+ },
+ {
+  "w": "of",
+  "start": 0.64,
+  "end": 0.88
+ },
+ {
+  "w": "Russia",
+  "start": 0.88,
+  "end": 1.22
+ },
+ {
+  "w": "that",
+  "start": 1.22,
+  "end": 1.66
+ },
+ {
+  "w": "doesn't",
+  "start": 1.66,
+  "end": 2.24
+ },
+ {
+  "w": "touch",
+  "start": 2.24,
+  "end": 2.44
+ },
+ {
+  "w": "Russia.",
+  "start": 2.44,
+  "end": 2.94
+ },
+ {
+  "w": "This",
+  "start": 3.54,
+  "end": 3.6
+ },
+ {
+  "w": "is",
+  "start": 3.6,
+  "end": 4.0
+ },
+ {
+  "w": "Kaliningrad.",
+  "start": 4.0,
+  "end": 4.72
+ },
+ {
+  "w": "About",
+  "start": 5.24,
+  "end": 5.36
+ },
+ {
+  "w": "a",
+  "start": 5.36,
+  "end": 5.54
+ },
+ {
+  "w": "million",
+  "start": 5.54,
+  "end": 5.8
+ },
+ {
+  "w": "people",
+  "start": 5.8,
+  "end": 6.3
+ },
+ {
+  "w": "squeezed",
+  "start": 6.3,
+  "end": 6.8
+ },
+ {
+  "w": "between",
+  "start": 6.8,
+  "end": 7.26
+ },
+ {
+  "w": "Poland",
+  "start": 7.26,
+  "end": 7.6
+ },
+ {
+  "w": "and",
+  "start": 7.6,
+  "end": 7.92
+ },
+ {
+  "w": "Lithuania",
+  "start": 7.92,
+  "end": 8.34
+ },
+ {
+  "w": "on",
+  "start": 8.34,
+  "end": 8.76
+ },
+ {
+  "w": "the",
+  "start": 8.76,
+  "end": 8.9
+ },
+ {
+  "w": "Baltic",
+  "start": 8.9,
+  "end": 9.18
+ },
+ {
+  "w": "Sea.",
+  "start": 9.18,
+  "end": 9.56
+ },
+ {
+  "w": "To",
+  "start": 9.98,
+  "end": 10.06
+ },
+ {
+  "w": "drive",
+  "start": 10.06,
+  "end": 10.3
+ },
+ {
+  "w": "there",
+  "start": 10.3,
+  "end": 10.5
+ },
+ {
+  "w": "from",
+  "start": 10.5,
+  "end": 10.7
+ },
+ {
+  "w": "Moscow,",
+  "start": 10.7,
+  "end": 11.08
+ },
+ {
+  "w": "you'd",
+  "start": 11.46,
+  "end": 11.58
+ },
+ {
+  "w": "have",
+  "start": 11.58,
+  "end": 11.7
+ },
+ {
+  "w": "to",
+  "start": 11.7,
+  "end": 11.84
+ },
+ {
+  "w": "cross",
+  "start": 11.84,
+  "end": 12.12
+ },
+ {
+  "w": "another",
+  "start": 12.12,
+  "end": 12.58
+ },
+ {
+  "w": "country.",
+  "start": 12.58,
+  "end": 13.12
+ },
+ {
+  "w": "How",
+  "start": 13.6,
+  "end": 13.72
+ },
+ {
+  "w": "did",
+  "start": 13.72,
+  "end": 13.84
+ },
+ {
+  "w": "that",
+  "start": 13.84,
+  "end": 14.02
+ },
+ {
+  "w": "happen?",
+  "start": 14.02,
+  "end": 14.38
+ },
+ {
+  "w": "It",
+  "start": 14.86,
+  "end": 14.98
+ },
+ {
+  "w": "used",
+  "start": 14.98,
+  "end": 15.22
+ },
+ {
+  "w": "to",
+  "start": 15.22,
+  "end": 15.42
+ },
+ {
+  "w": "be",
+  "start": 15.42,
+  "end": 15.56
+ },
+ {
+  "w": "the",
+  "start": 15.56,
+  "end": 15.74
+ },
+ {
+  "w": "German",
+  "start": 15.74,
+  "end": 16.04
+ },
+ {
+  "w": "city",
+  "start": 16.04,
+  "end": 16.34
+ },
+ {
+  "w": "of",
+  "start": 16.34,
+  "end": 16.64
+ },
+ {
+  "w": "K\u00f6nigsberg.",
+  "start": 16.64,
+  "end": 17.24
+ },
+ {
+  "w": "After",
+  "start": 17.68,
+  "end": 17.9
+ },
+ {
+  "w": "World",
+  "start": 17.9,
+  "end": 18.12
+ },
+ {
+  "w": "War",
+  "start": 18.12,
+  "end": 18.36
+ },
+ {
+  "w": "II,",
+  "start": 18.36,
+  "end": 18.66
+ },
+ {
+  "w": "the",
+  "start": 18.86,
+  "end": 19.02
+ },
+ {
+  "w": "Soviet",
+  "start": 19.02,
+  "end": 19.38
+ },
+ {
+  "w": "Union",
+  "start": 19.38,
+  "end": 19.7
+ },
+ {
+  "w": "took",
+  "start": 19.7,
+  "end": 20.0
+ },
+ {
+  "w": "it.",
+  "start": 20.0,
+  "end": 20.3
+ },
+ {
+  "w": "Back",
+  "start": 20.58,
+  "end": 20.7
+ },
+ {
+  "w": "then,",
+  "start": 20.7,
+  "end": 21.06
+ },
+ {
+  "w": "nobody",
+  "start": 21.28,
+  "end": 21.42
+ },
+ {
+  "w": "cared.",
+  "start": 21.42,
+  "end": 21.8
+ },
+ {
+  "w": "Lithuania",
+  "start": 22.28,
+  "end": 22.6
+ },
+ {
+  "w": "was",
+  "start": 22.6,
+  "end": 22.98
+ },
+ {
+  "w": "Soviet",
+  "start": 22.98,
+  "end": 23.34
+ },
+ {
+  "w": "too.",
+  "start": 23.34,
+  "end": 23.66
+ },
+ {
+  "w": "Then,",
+  "start": 23.66,
+  "end": 24.34
+ },
+ {
+  "w": "in",
+  "start": 24.42,
+  "end": 24.68
+ },
+ {
+  "w": "1991,",
+  "start": 24.68,
+  "end": 25.44
+ },
+ {
+  "w": "the",
+  "start": 26.02,
+  "end": 26.08
+ },
+ {
+  "w": "Soviet",
+  "start": 26.08,
+  "end": 26.42
+ },
+ {
+  "w": "Union",
+  "start": 26.42,
+  "end": 26.82
+ },
+ {
+  "w": "broke",
+  "start": 26.82,
+  "end": 27.14
+ },
+ {
+  "w": "apart.",
+  "start": 27.14,
+  "end": 27.62
+ },
+ {
+  "w": "Overnight,",
+  "start": 28.0,
+  "end": 28.5
+ },
+ {
+  "w": "Kaliningrad",
+  "start": 29.0,
+  "end": 29.46
+ },
+ {
+  "w": "was",
+  "start": 29.46,
+  "end": 29.72
+ },
+ {
+  "w": "cut",
+  "start": 29.72,
+  "end": 29.98
+ },
+ {
+  "w": "off.",
+  "start": 29.98,
+  "end": 30.3
+ },
+ {
+  "w": "Today,",
+  "start": 30.7,
+  "end": 30.96
+ },
+ {
+  "w": "it's",
+  "start": 31.24,
+  "end": 31.44
+ },
+ {
+  "w": "home",
+  "start": 31.44,
+  "end": 31.6
+ },
+ {
+  "w": "to",
+  "start": 31.6,
+  "end": 31.82
+ },
+ {
+  "w": "Russia's",
+  "start": 31.82,
+  "end": 32.36
+ },
+ {
+  "w": "Baltic",
+  "start": 32.36,
+  "end": 32.58
+ },
+ {
+  "w": "fleet.",
+  "start": 32.58,
+  "end": 32.92
+ },
+ {
+  "w": "But",
+  "start": 33.36,
+  "end": 33.46
+ },
+ {
+  "w": "here's",
+  "start": 33.46,
+  "end": 33.88
+ },
+ {
+  "w": "the",
+  "start": 33.88,
+  "end": 34.04
+ },
+ {
+  "w": "twist.",
+  "start": 34.04,
+  "end": 34.36
+ },
+ {
+  "w": "Look",
+  "start": 34.82,
+  "end": 34.92
+ },
+ {
+  "w": "at",
+  "start": 34.92,
+  "end": 35.02
+ },
+ {
+  "w": "the",
+  "start": 35.02,
+  "end": 35.16
+ },
+ {
+  "w": "strip",
+  "start": 35.16,
+  "end": 35.36
+ },
+ {
+  "w": "of",
+  "start": 35.36,
+  "end": 35.52
+ },
+ {
+  "w": "land",
+  "start": 35.52,
+  "end": 35.78
+ },
+ {
+  "w": "between",
+  "start": 35.78,
+  "end": 36.14
+ },
+ {
+  "w": "Kaliningrad",
+  "start": 36.14,
+  "end": 36.86
+ },
+ {
+  "w": "and",
+  "start": 36.86,
+  "end": 37.16
+ },
+ {
+  "w": "Belarus.",
+  "start": 37.16,
+  "end": 37.46
+ },
+ {
+  "w": "It's",
+  "start": 38.08,
+  "end": 38.26
+ },
+ {
+  "w": "only",
+  "start": 38.26,
+  "end": 38.48
+ },
+ {
+  "w": "about",
+  "start": 38.48,
+  "end": 38.76
+ },
+ {
+  "w": "40",
+  "start": 38.76,
+  "end": 39.18
+ },
+ {
+  "w": "miles",
+  "start": 39.18,
+  "end": 39.48
+ },
+ {
+  "w": "wide.",
+  "start": 39.48,
+  "end": 39.94
+ },
+ {
+  "w": "It's",
+  "start": 40.24,
+  "end": 40.44
+ },
+ {
+  "w": "called",
+  "start": 40.44,
+  "end": 40.72
+ },
+ {
+  "w": "the",
+  "start": 40.72,
+  "end": 40.98
+ },
+ {
+  "w": "Suwa\u0142ki",
+  "start": 40.98,
+  "end": 41.54
+ },
+ {
+  "w": "Gap.",
+  "start": 41.54,
+  "end": 41.82
+ },
+ {
+  "w": "And",
+  "start": 42.16,
+  "end": 42.28
+ },
+ {
+  "w": "it's",
+  "start": 42.28,
+  "end": 42.46
+ },
+ {
+  "w": "the",
+  "start": 42.46,
+  "end": 42.58
+ },
+ {
+  "w": "only",
+  "start": 42.58,
+  "end": 42.96
+ },
+ {
+  "w": "land",
+  "start": 42.96,
+  "end": 43.3
+ },
+ {
+  "w": "link",
+  "start": 43.3,
+  "end": 43.56
+ },
+ {
+  "w": "between",
+  "start": 43.56,
+  "end": 43.88
+ },
+ {
+  "w": "Estonia,",
+  "start": 43.88,
+  "end": 44.34
+ },
+ {
+  "w": "Latvia,",
+  "start": 44.94,
+  "end": 45.06
+ },
+ {
+  "w": "Lithuania,",
+  "start": 45.5,
+  "end": 45.88
+ },
+ {
+  "w": "and",
+  "start": 46.28,
+  "end": 46.4
+ },
+ {
+  "w": "the",
+  "start": 46.4,
+  "end": 46.54
+ },
+ {
+  "w": "rest",
+  "start": 46.54,
+  "end": 46.78
+ },
+ {
+  "w": "of",
+  "start": 46.78,
+  "end": 46.98
+ },
+ {
+  "w": "NATO.",
+  "start": 46.98,
+  "end": 47.22
+ },
+ {
+  "w": "So",
+  "start": 47.72,
+  "end": 47.94
+ },
+ {
+  "w": "Russia",
+  "start": 47.94,
+  "end": 48.4
+ },
+ {
+  "w": "has",
+  "start": 48.4,
+  "end": 48.72
+ },
+ {
+  "w": "a",
+  "start": 48.72,
+  "end": 48.9
+ },
+ {
+  "w": "piece",
+  "start": 48.9,
+  "end": 49.14
+ },
+ {
+  "w": "it",
+  "start": 49.14,
+  "end": 49.38
+ },
+ {
+  "w": "can't",
+  "start": 49.38,
+  "end": 49.74
+ },
+ {
+  "w": "reach.",
+  "start": 49.74,
+  "end": 50.0
+ },
+ {
+  "w": "NATO",
+  "start": 50.52,
+  "end": 50.7
+ },
+ {
+  "w": "has",
+  "start": 50.7,
+  "end": 51.02
+ },
+ {
+  "w": "a",
+  "start": 51.02,
+  "end": 51.18
+ },
+ {
+  "w": "corridor",
+  "start": 51.18,
+  "end": 51.56
+ },
+ {
+  "w": "it",
+  "start": 51.56,
+  "end": 51.94
+ },
+ {
+  "w": "can't",
+  "start": 51.94,
+  "end": 52.38
+ },
+ {
+  "w": "lose.",
+  "start": 52.38,
+  "end": 52.66
+ },
+ {
+  "w": "40",
+  "start": 52.66,
+  "end": 53.48
+ },
+ {
+  "w": "miles.",
+  "start": 53.48,
+  "end": 53.86
+ },
+ {
+  "w": "And",
+  "start": 54.36,
+  "end": 54.44
+ },
+ {
+  "w": "both",
+  "start": 54.44,
+  "end": 54.7
+ },
+ {
+  "w": "sides",
+  "start": 54.7,
+  "end": 55.1
+ },
+ {
+  "w": "are",
+  "start": 55.1,
+  "end": 55.36
+ },
+ {
+  "w": "watching.",
+  "start": 55.36,
+  "end": 55.68
+ }
+]
