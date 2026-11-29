@@ -7,6 +7,9 @@
  "basemap": {
   "style": "satellite"
  },
+ "geojson": {
+  "kgd": "kaliningrad.geojson"
+ },
  "borders": {
   "countries": true,
   "color": "rgba(255,255,255,0.6)",
@@ -103,8 +106,7 @@
     },
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
@@ -153,8 +155,7 @@
    "elements": [
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
@@ -193,54 +194,15 @@
      ]
     },
     {
-     "type": "area",
-     "points": [
-      [
-       16.5,
-       54.6
-      ],
-      [
-       18.8,
-       54.5
-      ],
-      [
-       19.6,
-       54.45
-      ],
-      [
-       20.0,
-       55.2
-      ],
-      [
-       21.0,
-       56.0
-      ],
-      [
-       20.4,
-       57.2
-      ],
-      [
-       17.0,
-       56.6
-      ],
-      [
-       15.2,
-       55.2
-      ]
-     ],
-     "smooth": true,
-     "names": [
-      "Baltic Sea"
-     ],
-     "style": "tint",
-     "fill": "zoneBlue",
-     "opacity": 0.35,
-     "t0": 1.7,
-     "label": "BALTIC SEA",
-     "labelAt": [
-      18.2,
-      55.6
-     ]
+     "type": "label",
+     "lon": 18.6,
+     "lat": 55.5,
+     "text": "BALTIC SEA",
+     "size": 40,
+     "serif": true,
+     "italic": true,
+     "color": "#9fd4ff",
+     "t0": 1.8
     },
     {
      "type": "caption",
@@ -280,8 +242,7 @@
     },
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
@@ -388,15 +349,14 @@
     },
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
      "style": "zone",
      "fill": "zoneYellow",
      "t0": 2.2,
-     "label": "GERMANY  (until 1945)",
+     "label": "NORTHERN EAST PRUSSIA · GERMANY",
      "labelAt": [
       21.2,
       55.25
@@ -438,8 +398,7 @@
    "elements": [
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
@@ -458,15 +417,14 @@
     },
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
      "style": "solid",
      "fill": "hot",
      "t0": 2.0,
-     "label": "USSR",
+     "label": "SOVIET UNION · 1945",
      "labelAt": [
       21.2,
       55.25
@@ -491,9 +449,9 @@
      "span": 8
     },
     "to": {
-     "lon": 40,
-     "lat": 57,
-     "span": 80
+     "lon": 36,
+     "lat": 56,
+     "span": 48
     },
     "ease": "inOut"
    },
@@ -502,7 +460,23 @@
      "type": "region",
      "set": "countries",
      "names": [
-      "Russia",
+      "Russia"
+     ],
+     "style": "solid",
+     "fill": "#b5302a",
+     "opacity": 0.8,
+     "t0": 0.2,
+     "sfx": false,
+     "label": "RUSSIAN SFSR",
+     "labelAt": [
+      42,
+      60
+     ]
+    },
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
       "Ukraine",
       "Belarus",
       "Lithuania",
@@ -520,12 +494,12 @@
      ],
      "style": "solid",
      "fill": "hot",
-     "opacity": 0.55,
+     "opacity": 0.5,
      "t0": 0.2,
      "label": "SOVIET UNION",
      "labelAt": [
-      62,
-      62
+      30,
+      49.5
      ]
     },
     {
@@ -568,9 +542,9 @@
    "end": 27.9,
    "cam": {
     "from": {
-     "lon": 40,
-     "lat": 57,
-     "span": 80
+     "lon": 36,
+     "lat": 56,
+     "span": 48
     },
     "to": {
      "lon": 30,
@@ -721,8 +695,7 @@
     },
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
@@ -750,22 +723,21 @@
    "end": 33.3,
    "cam": {
     "from": {
-     "lon": 20.4,
+     "lon": 20.6,
      "lat": 54.75,
-     "span": 4.5
+     "span": 4.2
     },
     "to": {
-     "lon": 20.1,
-     "lat": 54.7,
-     "span": 3.4
+     "lon": 20.3,
+     "lat": 54.72,
+     "span": 3.2
     },
     "ease": "inOut"
    },
    "elements": [
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
@@ -774,56 +746,53 @@
      "sfx": false
     },
     {
-     "type": "area",
-     "names": [
-      "Baltic Fleet"
-     ],
-     "points": [
-      [
-       19.75,
-       54.55
-      ],
-      [
-       20.05,
-       54.55
-      ],
-      [
-       20.05,
-       54.75
-      ],
-      [
-       19.75,
-       54.75
-      ]
-     ],
-     "smooth": true,
-     "style": "solid",
-     "fill": "zoneBlue",
+     "type": "pin",
+     "lon": 20.51,
+     "lat": 54.71,
+     "t0": 1.6
+    },
+    {
+     "type": "label",
+     "lon": 20.51,
+     "lat": 54.82,
+     "text": "FLEET HQ · KALININGRAD",
+     "size": 32,
+     "weight": 700,
+     "anchor": "middle",
      "t0": 1.6
     },
     {
      "type": "pin",
      "lon": 19.91,
      "lat": 54.65,
-     "label": "BALTIC FLEET",
-     "t0": 1.6,
-     "sfx": false
+     "t0": 1.9,
+     "color": "#3f9de8"
+    },
+    {
+     "type": "label",
+     "lon": 19.96,
+     "lat": 54.53,
+     "text": "MAIN BASE · BALTIYSK",
+     "size": 32,
+     "weight": 700,
+     "anchor": "middle",
+     "t0": 1.9
     },
     {
      "type": "icon",
      "icon": "ship",
      "points": [
       {
-       "lon": 19.35,
+       "lon": 19.5,
        "lat": 54.85
       },
       {
-       "lon": 19.05,
-       "lat": 54.6
+       "lon": 19.25,
+       "lat": 54.7
       },
       {
-       "lon": 19.55,
-       "lat": 55.1
+       "lon": 19.6,
+       "lat": 55.05
       }
      ],
      "size": 56,
@@ -928,8 +897,7 @@
     },
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
@@ -1037,8 +1005,7 @@
     },
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
@@ -1079,6 +1046,15 @@
      "text": "~40 MILES",
      "size": 130,
      "t0": 0.85
+    },
+    {
+     "type": "label",
+     "x": 540,
+     "y": 610,
+     "text": "65 km · shortest gap between the borders",
+     "size": 34,
+     "anchor": "middle",
+     "t0": 1.1
     },
     {
      "type": "caption",
@@ -1170,8 +1146,7 @@
     },
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
@@ -1271,8 +1246,7 @@
     },
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
@@ -1443,10 +1417,18 @@
       "Bulgaria",
       "Italy",
       "Slovenia",
-      "Croatia"
+      "Croatia",
+      "Spain",
+      "Portugal",
+      "Greece",
+      "Turkey",
+      "Albania",
+      "Macedonia",
+      "Montenegro",
+      "Iceland"
      ],
      "style": "tint",
-     "t0": 1.0,
+     "t0": 0.5,
      "label": "NATO",
      "labelAt": [
       14,
@@ -1523,8 +1505,7 @@
     },
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
@@ -1566,7 +1547,11 @@
       "Poland",
       "Lithuania",
       "Latvia",
-      "Estonia"
+      "Estonia",
+      "Finland",
+      "Sweden",
+      "Germany",
+      "Denmark"
      ],
      "style": "tint",
      "t0": 0.1,
@@ -1661,8 +1646,7 @@
     },
     {
      "type": "region",
-     "set": "provinces",
-     "country": "RUS",
+     "set": "kgd",
      "names": [
       "Kaliningrad"
      ],
